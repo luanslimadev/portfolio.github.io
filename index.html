@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luan Lima — Desenvolvedor Full Stack & Criador de Experiências Digitais" />
+  <title>Luan Lima — Full Stack & Experiências Digitais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="gradient-orb gradient-orb--1" aria-hidden="true"></div>
+  <div class="gradient-orb gradient-orb--2" aria-hidden="true"></div>
+  <div class="gradient-orb gradient-orb--3" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__logo">
+      <span class="nav__logo-mark">L</span>
+      <span class="nav__logo-text">Luan Lima</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="#about" class="nav__link">Sobre</a></li>
+      <li><a href="#projects" class="nav__link">Projetos</a></li>
+      <li><a href="#skills" class="nav__link">Skills</a></li>
+      <li><a href="#contact" class="nav__link">Contato</a></li>
+    </ul>
+    <a href="#contact" class="nav__cta">Vamos conversar</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-menu__link">Sobre</a>
+    <a href="#projects" class="mobile-menu__link">Projetos</a>
+    <a href="#skills" class="mobile-menu__link">Skills</a>
+    <a href="#contact" class="mobile-menu__link">Contato</a>
+  </div>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Disponível para novos projetos</p>
+        <h1 class="hero__title reveal">
+          <span class="hero__name">Luan Lima</span>
+          <span class="hero__role">Desenvolvedor Full Stack &amp;<br />Criador de Experiências Digitais</span>
+        </h1>
+        <p class="hero__desc reveal">
+          Transformo ideias complexas em interfaces elegantes, sistemas robustos
+          e experiências digitais que as pessoas realmente lembram.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">
+            <span>Ver Projetos</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost">Contato</a>
+        </div>
+        <div class="hero__meta reveal">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="40">0</span><span class="hero__stat-plus">+</span>
+            <span class="hero__stat-label">Projetos</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="5">0</span><span class="hero__stat-plus">+</span>
+            <span class="hero__stat-label">Anos</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-count="15">0</span><span class="hero__stat-plus">+</span>
+            <span class="hero__stat-label">Clientes</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Rolar para baixo">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">01 — Sobre</span>
+          <h2 class="section__title">A mente por trás<br /><em>da experiência</em></h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__portrait reveal">
+            <div class="about__frame">
+              <div class="about__avatar">
+                <span class="about__initials">LL</span>
+                <div class="about__ring"></div>
+                <div class="about__ring about__ring--2"></div>
+              </div>
+              <div class="about__badge">
+                <span class="about__badge-dot"></span>
+                Open to work
+              </div>
+            </div>
+          </div>
+          <div class="about__body reveal">
+            <p class="about__lead">
+              Sou um desenvolvedor full stack obcecado por detalhes — do pixel ao deploy.
+              Acredito que código bem escrito e design sofisticado não são opostos:
+              são a mesma linguagem falada em dialetos diferentes.
+            </p>
+            <p class="about__text">
+              Trabalho na interseção entre engenharia e estética, criando produtos digitais
+              que performam com excelência técnica e transmitem presença visual memorável.
+              Cada projeto é uma oportunidade de elevar o padrão.
+            </p>
+            <div class="about__highlights">
+              <div class="about__chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Arquitetura escalável
+              </div>
+              <div class="about__chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                UI/UX de elite
+              </div>
+              <div class="about__chip">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Performance first
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">02 — Projetos</span>
+          <h2 class="section__title">Trabalho selecionado<br /><em>com intenção</em></h2>
+        </div>
+        <div class="projects__grid">
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--1">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">01</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>Next.js</span><span>TypeScript</span><span>Stripe</span>
+                </div>
+                <h3 class="project-card__title">Nexus Commerce</h3>
+                <p class="project-card__desc">Plataforma e-commerce headless com checkout fluido e dashboard analytics em tempo real.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--2">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">02</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>React</span><span>Node.js</span><span>WebSocket</span>
+                </div>
+                <h3 class="project-card__title">Aura Dashboard</h3>
+                <p class="project-card__desc">Sistema de monitoramento IoT com visualizações 3D e alertas inteligentes baseados em ML.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--3">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">03</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>Vue</span><span>Firebase</span><span>PWA</span>
+                </div>
+                <h3 class="project-card__title">Pulse Social</h3>
+                <p class="project-card__desc">Rede social minimalista focada em conteúdo de qualidade, com feed algorítmico personalizado.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--4">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">04</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>Python</span><span>FastAPI</span><span>OpenAI</span>
+                </div>
+                <h3 class="project-card__title">Lumen AI</h3>
+                <p class="project-card__desc">Assistente de produtividade com IA generativa, integração multi-app e workflows automáticos.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--5">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">05</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>React Native</span><span>GraphQL</span>
+                </div>
+                <h3 class="project-card__title">Orbit Finance</h3>
+                <p class="project-card__desc">App fintech com gestão de investimentos, carteira digital e insights preditivos de mercado.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tilt>
+            <div class="project-card__inner">
+              <div class="project-card__visual project-card__visual--6">
+                <div class="project-card__pattern"></div>
+                <span class="project-card__num">06</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__tags">
+                  <span>Three.js</span><span>WebGL</span><span>GSAP</span>
+                </div>
+                <h3 class="project-card__title">Vertex Studio</h3>
+                <p class="project-card__desc">Site imersivo para estúdio criativo com cenas 3D interativas e storytelling cinematográfico.</p>
+                <a href="#" class="project-card__link" data-cursor="pointer">
+                  Explorar
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">03 — Skills</span>
+          <h2 class="section__title">Ferramentas do<br /><em>ofício</em></h2>
+        </div>
+        <div class="skills__grid">
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Frontend</h3>
+            <div class="skill-group__items">
+              <div class="skill-item" style="--p: 95">
+                <div class="skill-item__top">
+                  <span>React / Next.js</span>
+                  <span class="skill-item__val">95%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 90">
+                <div class="skill-item__top">
+                  <span>TypeScript</span>
+                  <span class="skill-item__val">90%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 92">
+                <div class="skill-item__top">
+                  <span>CSS / Tailwind</span>
+                  <span class="skill-item__val">92%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 85">
+                <div class="skill-item__top">
+                  <span>Three.js / WebGL</span>
+                  <span class="skill-item__val">85%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">Backend</h3>
+            <div class="skill-group__items">
+              <div class="skill-item" style="--p: 88">
+                <div class="skill-item__top">
+                  <span>Node.js / Express</span>
+                  <span class="skill-item__val">88%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 82">
+                <div class="skill-item__top">
+                  <span>Python / FastAPI</span>
+                  <span class="skill-item__val">82%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 86">
+                <div class="skill-item__top">
+                  <span>PostgreSQL / MongoDB</span>
+                  <span class="skill-item__val">86%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 80">
+                <div class="skill-item__top">
+                  <span>GraphQL / REST</span>
+                  <span class="skill-item__val">80%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3 class="skill-group__title">DevOps &amp; Tools</h3>
+            <div class="skill-group__items">
+              <div class="skill-item" style="--p: 84">
+                <div class="skill-item__top">
+                  <span>Docker / CI-CD</span>
+                  <span class="skill-item__val">84%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 90">
+                <div class="skill-item__top">
+                  <span>Git / GitHub</span>
+                  <span class="skill-item__val">90%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 78">
+                <div class="skill-item__top">
+                  <span>AWS / Vercel</span>
+                  <span class="skill-item__val">78%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+              <div class="skill-item" style="--p: 88">
+                <div class="skill-item__top">
+                  <span>Figma / Design Systems</span>
+                  <span class="skill-item__val">88%</span>
+                </div>
+                <div class="skill-item__bar"><div class="skill-item__fill"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skills__stack reveal">
+          <div class="stack-pill">JavaScript</div>
+          <div class="stack-pill">TypeScript</div>
+          <div class="stack-pill">React</div>
+          <div class="stack-pill">Next.js</div>
+          <div class="stack-pill">Vue</div>
+          <div class="stack-pill">Node.js</div>
+          <div class="stack-pill">Python</div>
+          <div class="stack-pill">PostgreSQL</div>
+          <div class="stack-pill">MongoDB</div>
+          <div class="stack-pill">Docker</div>
+          <div class="stack-pill">AWS</div>
+          <div class="stack-pill">Three.js</div>
+          <div class="stack-pill">GSAP</div>
+          <div class="stack-pill">Tailwind</div>
+          <div class="stack-pill">GraphQL</div>
+          <div class="stack-pill">Figma</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__tag">04 — Contato</span>
+          <h2 class="section__title">Vamos criar algo<br /><em>extraordinário</em></h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <p class="contact__lead">
+              Tem um projeto em mente? Uma ideia ousada? Ou só quer trocar uma ideia
+              sobre tecnologia e design? Estou a uma mensagem de distância.
+            </p>
+            <div class="contact__details">
+              <a href="mailto:luan@example.com" class="contact__detail" data-cursor="pointer">
+                <span class="contact__detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact__detail-label">Email</span>
+                  <span class="contact__detail-value">haukprofessor@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact__detail" data-cursor="pointer">
+                <span class="contact__detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact__detail-label">LinkedIn</span>
+                  <span class="contact__detail-value">/in/luanlima</span>
+                </div>
+              </a>
+              <a href="https://github.com" target="_blank" rel="noopener" class="contact__detail" data-cursor="pointer">
+                <span class="contact__detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <div>
+                  <span class="contact__detail-label">GitHub</span>
+                  <span class="contact__detail-value">@luanslimadev</span>
+                </div>
+              </a>
+            </div>
+            <div class="contact__socials">
+              <a href="https://twitter.com" target="_blank" rel="noopener" class="social-btn" aria-label="Twitter" data-cursor="pointer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/></svg>
+              </a>
+              <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram" data-cursor="pointer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-btn" aria-label="Dribbble" data-cursor="pointer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+              </a>
+            </div>
+          </div>
+          <form class="contact__form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nome</label>
+              <input type="text" id="name" name="name" placeholder="Seu nome" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="subject">Assunto</label>
+              <input type="text" id="subject" name="subject" placeholder="Sobre o que vamos falar?" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="5" placeholder="Conte-me sobre seu projeto..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" data-cursor="pointer">
+              <span>Enviar mensagem</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-mark">L</span>
+        <span>Luan Lima</span>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> Luan Lima. Feito com intenção.</p>
+      <a href="#hero" class="footer__top" aria-label="Voltar ao topo">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
